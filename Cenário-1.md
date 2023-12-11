@@ -1,5 +1,3 @@
-## Cenário 1
-
 ### Requisitos
 * 3 sub-redes sendo:
   * Rede 1: 10 computadores e IP classe A
